@@ -1,0 +1,71 @@
+{
+  "seed": 578,
+  "data": {
+    "weighting": "value",
+    "start": "1990-01-01",
+    "end": "2025-12-31",
+    "windows": [
+      5,
+      20,
+      60
+    ],
+    "horizon": 20,
+    "train_end": "2015-12-31",
+    "validation_end": "2019-12-31",
+    "test_end": "2025-12-31",
+    "highlight": "BusEq"
+  },
+  "model": {
+    "hidden_dims": [
+      128,
+      128
+    ],
+    "embedding_dim": 64,
+    "projector_hidden_dim": 128,
+    "projection_dim": 32
+  },
+  "objectives": {
+    "infonce_temperature": 0.2,
+    "vicreg": {
+      "invariance_weight": 25.0,
+      "variance_weight": 25.0,
+      "covariance_weight": 1.0,
+      "variance_floor": 1.0,
+      "epsilon": 0.0001
+    }
+  },
+  "training": {
+    "epochs": 100,
+    "batch_size": 512,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "checkpoint_every_steps": 100,
+    "smoke_steps": 4,
+    "cpu_threads": 1,
+    "gradient_clip_norm": 5.0,
+    "geometry_every_epochs": 10
+  },
+  "augmentation": {
+    "scale_log_bound": 0.6931471805599453,
+    "mask_windows": [
+      5,
+      60
+    ],
+    "mask_clean_probability": 0.2
+  },
+  "smoke": {
+    "train_dates": 64,
+    "validation_dates": 16
+  },
+  "evaluation": {
+    "ridge_alphas": [
+      0.01,
+      1.0,
+      100.0
+    ],
+    "tree_iterations": 100,
+    "bootstrap_resamples": 500,
+    "bootstrap_block_days": 20,
+    "cpu_threads": 1
+  }
+}

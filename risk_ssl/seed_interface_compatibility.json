@@ -1,0 +1,20 @@
+{
+  "change": "Seed CLI and structured masking extension preserve the original seed-578 scale-only numerical path when masking and geometry are disabled.",
+  "seed": 578,
+  "previous_implementation_sha256": "9b06d73fb9005da6a7d3636f0dbeb38425fd4d4823281dd368e5ef6c2ecd0a99",
+  "approved_sources": {
+    "training.py": "e320833607c38d147414f094f5e582344d89d026b91c4d0de7116efd87a3a4a2",
+    "augmentations.py": "cc3be7007b16d6cffeb1d1fb44cc39c1a31286bda11fc71d7df98ca4e16de835",
+    "models.py": "08086938287ef1a6794e412da83fcbd6db65168740d3b5c662d2960d51640189",
+    "objectives.py": "3cf39561c7224d23ee644d05f1ab4624fc18177222c4a229bbd941208b24b9d2",
+    "features.py": "52e090e343619f0d03797115ef73b2d5d29bd8701113ce9a77275615e7f33164",
+    "provenance.py": "3aa5019eb73a8a71aa751bfdb669a0dcda0de3c2e8e8521aa22c7faf5995ce48",
+    "configuration.py": "572a6ba8f51d301abea3889f61cd51997218f7fc55d0bf632e0f27b5e69c8880",
+    "checkpoint_compatibility.py": "95eddc9c3dff87ac3b5816213e691307f2018ee50e5741c4c7c72e88bda638f9",
+    "masking.py": "8485c1bc3aeabeb295a32e5a54afa7992317d791d8ee204bd695bcf8663eaaca",
+    "diagnostics.py": "15add4b3d3cddb487e494a6e87f82fc4973e6d4d9600c7e8e32cf32e463fb90f"
+  },
+  "additional_compatible_implementation_sha256": [
+    "465cb6f77500dee228d745e54f5c2a8d75765c25adbe0fca4a12426b8618c68a"
+  ]
+}

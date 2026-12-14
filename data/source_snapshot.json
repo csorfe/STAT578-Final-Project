@@ -1,0 +1,12 @@
+{
+  "files": {
+    "30_Industry_Portfolios_daily_CSV.zip": {
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/30_Industry_Portfolios_daily_CSV.zip",
+      "sha256": "e9278f00793c8b6d59f2ef6fd813af97d02ec601bfe8a835b111c6b65c1b24c6"
+    },
+    "Siccodes30.zip": {
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Siccodes30.zip",
+      "sha256": "eddab10956ef97c8e5cb867ddf5c89e8126e75ea5cb889b2607941c52a2b6272"
+    }
+  }
+}
